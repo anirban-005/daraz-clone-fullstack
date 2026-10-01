@@ -1,0 +1,23 @@
+# Node / frontend
+react_frontend/node_modules/
+react_frontend/dist/
+react_frontend/.vite/
+react_frontend/.cache/
+
+# Java / backend
+springboot_backend/target/
+springboot_backend/.classpath
+springboot_backend/.project
+springboot_backend/.settings/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
