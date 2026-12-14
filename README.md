@@ -1,4 +1,4 @@
-# Daraz Clone
+# Daraz
 
 This is a simple full-stack e-commerce practice project built to learn how a React frontend and a Spring Boot backend work together in a real application.
 
